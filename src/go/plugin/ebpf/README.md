@@ -277,6 +277,7 @@ modules:
   dns: yes
   fd: yes
   hardirq: yes
+  mdflush: yes
   mount: yes
   softirq: yes
   socket: yes
